@@ -1,0 +1,7 @@
+PATCH http://localhost:3001/tasks
+Content-Type:application/json
+
+{
+    "_id" : "69b103855eedcd0a914672ef",
+    "title":"newly updated"
+}

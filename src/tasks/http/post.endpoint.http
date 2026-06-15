@@ -1,0 +1,11 @@
+POST http://localhost:3001/tasks
+Content-Type:application/json
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OWM2NmFjZjc0Y2QyMzA3MGVjNzI1ZTciLCJlbWFpbCI6ImpvaG5AZG9lLmNvbSIsImlhdCI6MTc3NDc2ODUzNiwiZXhwIjoxNzc0ODU0OTM2fQ.8XB-6j7IDWEc8l0ZuRpvKiswLnc554zFLtf1mNYlpPQ
+
+{
+    "title":"Task me an User Id",
+    "dueDate":"2026-03-03T15:53:00Z",
+    "description":"this is type of project for learning backend",
+    "priority":"normal",
+    "status":"completed"
+}
