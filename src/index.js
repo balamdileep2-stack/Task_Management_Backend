@@ -8,7 +8,7 @@ const envFile = `.env.${process.env.NODE_ENV}`;
 
 dotenv.config({path:envFile});
 const app=express();
-const port=parseInt(process.env.PORT);
+const port=process.env.PORT || 3001;
 
 app.use(express.json());
 
